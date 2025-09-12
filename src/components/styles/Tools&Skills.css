@@ -1,0 +1,91 @@
+.tools-skills {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 25px;
+  background: linear-gradient(145deg, #ffffff, #f2f2f2);
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.tools-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tools-header h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2c4e34;
+}
+
+.expand-btn {
+  background: #2c4e34;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 8px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.expand-btn:hover {
+  background: #9553a0;
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Expandable content */
+.tools-content {
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transform: translateY(-10px);
+  transition: all 0.5s ease-in-out;
+  margin-top: 15px;
+}
+
+.tools-content.expanded {
+  opacity: 1;
+  max-height: 600px;
+  transform: translateY(0);
+}
+
+/* Sections */
+.tools-section, .skills-section {
+  margin-bottom: 20px;
+}
+
+.tools-section h3, .skills-section h3 {
+  font-size: 18px;
+  color: #2c4e34;
+  margin-bottom: 10px;
+  border-left: 4px solid #9553a0;
+  padding-left: 8px;
+}
+
+/* Tags / Pills */
+.tag-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag {
+  background: #2c4e34;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.tag:hover {
+  background: #9553a0;
+  transform: scale(1.05);
+  cursor: default;
+}

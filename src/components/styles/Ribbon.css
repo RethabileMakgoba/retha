@@ -1,0 +1,60 @@
+.ribbon {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #2c4e34; /* green background */
+  color: white;
+  padding: 20px 0; /* more vertical space inside */
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  margin: 40px 0; /* space above & below ribbon */
+}
+
+/* Slanted Yellow Corners */
+.ribbon::before,
+.ribbon::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 120px;
+  background: #9553a0; /* use your yellow */
+  transform: skewX(-20deg);
+  z-index: 1;
+}
+
+.ribbon::before {
+  left: -60px; /* bottom-left */
+}
+
+.ribbon::after {
+  right: -60px; /* top-right */
+}
+
+/* Scrolling Text */
+.ribbon-content {
+  display: inline-block;
+  white-space: nowrap;
+  animation: scrollText 30s linear infinite;
+  position: relative;
+  z-index: 2; /* keeps text above corners */
+  padding-left: 60px; /* breathing room at start */
+}
+
+.scrolling-text, .Ending{
+  color: white;
+  word-spacing: 2rem;
+}
+
+/* Animation */
+@keyframes scrollText {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}

@@ -1,0 +1,165 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 50px 40px;
+  gap: 60px;
+}
+
+/* LEFT SIDE */
+.hero-left {
+  flex: 1;
+}
+
+.hero-left h1 {
+  font-size: 2.2rem;
+  line-height: 1.5;
+  margin-bottom: 35px;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+.highlight {
+  color: #9553a0;
+  font-weight: 700;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Profile Button with Extension */
+.profile-btn {
+  display: flex;
+  align-items: center;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  overflow: hidden;
+  padding: 0;
+  /* background: #9553a0; */
+  border-color: #9553a0;
+  border-width: 2px;
+  border-style: solid;
+  height: 5vh;
+}
+
+.profile-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(44, 78, 52, 0.3);
+}
+
+.btn-text {
+  background-color: #2c4e34;
+  color: white;
+  padding: 14px 28px;
+  border-top-left-radius: 50px;
+  border-bottom-left-radius: 50px;
+  border-top-right-radius: 50px;
+  border-bottom-right-radius: 50px;
+
+  position: relative;
+  overflow: hidden;
+  transition: color 0.3s ease;
+}
+
+.btn-text::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background-color: #9553a0;
+  transition: left 0.4s ease;
+  z-index: 0;
+  border-top-left-radius: 50px;
+  border-bottom-left-radius: 50px;
+}
+
+.profile-btn:hover .btn-text::before {
+  left: 0; /* slide yellow over */
+}
+.btn-text span {
+  position: relative;
+  z-index: 1;
+}
+
+
+
+.btn-extend {
+  /* background-color: #9553a0; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 20px;
+  border-top-right-radius: 50px;
+  border-bottom-right-radius: 50px;
+  
+}
+
+.play-circle {
+  background: white;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.play-icon {
+  width: 0;
+  height: 0;
+  border-top: 7px solid transparent;
+  border-bottom: 7px solid transparent;
+  border-left: 12px solid #2c4e34;
+}
+/* Hire Me Button */
+.hire-btn {
+  background-color: white;
+  color: #111;
+  border: 2px solid #111;
+  border-radius: 50px;
+  padding: 12px 26px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.hire-btn:hover {
+  background-color: #f9f9f9;
+  transform: translateY(-2px);
+}
+
+/* RIGHT SIDE */
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* .image-placeholder {
+  width: 280px;
+  height: 280px;
+  background: linear-gradient(135deg, #e0e0e0, #cfcfcf);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #555;
+  font-weight: 600;
+  font-size: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+} */
+.hero-lottie{
+    width: 30vh ;
+    height: auto;
+}
